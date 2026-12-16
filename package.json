@@ -4,7 +4,10 @@
   "description": "Fast link shortening service featuring custom aliases, instant redirects, and live click telemetry built for scale.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "bench": "npm run build && node dist/benchmark.js"
   },
   "repository": {
     "type": "git",
