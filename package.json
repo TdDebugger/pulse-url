@@ -1,0 +1,33 @@
+{
+  "name": "pulse-url",
+  "version": "1.0.0",
+  "description": "Fast link shortening service featuring custom aliases, instant redirects, and live click telemetry built for scale.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TdDebugger/pulse-url.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TdDebugger/pulse-url/issues"
+  },
+  "homepage": "https://github.com/TdDebugger/pulse-url#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "ioredis": "^6.2.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
