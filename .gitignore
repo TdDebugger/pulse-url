@@ -1,4 +1,11 @@
-node_modules/
-dist/
-data.json
-.env
+node_modules/\ndist/\ndata.json\n.env
+
+# Common OS, log, and local env files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.env.local
+.env.*.local
+*.log
+*.bak
+*.swp
